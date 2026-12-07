@@ -1,5 +1,3 @@
-use itertools::Itertools;
-
 use crate::aoc::Solution;
 
 pub const INPUT: &str = include_str!("day2.txt");
